@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-09T22:37:09.134289Z",
+    "generated": "2026-12-09T22:53:07.757121Z",
     "shows": [
       "PetroNoia",
       "Oil Field 360",
@@ -407,12 +407,12 @@
       "timestamps": {}
     },
     {
-      "id": "ep_ibo_11_26__bill_zartler",
+      "id": "ep_ibo_12_26_bill_zartler",
       "show": "In Basin Observations",
       "name": "Bill Zartler",
       "role": "Founder, Co-CEO, and Chairman, Solaris Energy Infrastructure",
-      "date": "2026-11-01",
-      "file": "IBO-11-26- Bill Zartler.docx",
+      "date": "2026-12-01",
+      "file": "IBO-12-26-Bill Zartler.docx",
       "url": "",
       "spotify_url": "",
       "topics": [
@@ -2654,6 +2654,52 @@
       "topics": [
         "Oil & Gas",
         "Data Centers & AI"
+      ],
+      "timestamps": {}
+    },
+    {
+      "id": "ep_ibo_12_26_chris_berrie",
+      "show": "In Basin Observations",
+      "name": "Chris Berrie",
+      "role": "Oil and Gas Solutions Manager, Caterpillar",
+      "date": "2026-12-01",
+      "file": "IBO-12-26-Chris Berrie.docx",
+      "url": "",
+      "spotify_url": "",
+      "topics": [
+        "Oil & Gas",
+        "Energy Economics",
+        "Industry & Technology"
+      ],
+      "timestamps": {}
+    },
+    {
+      "id": "ep_pn_12_26_locus_bio_energy",
+      "show": "PetroNoia",
+      "name": "John Uhran and Martin Shumway",
+      "role": "CEO and Senior VP, Locus Bio-Energy",
+      "date": "2026-12-01",
+      "file": "PN-12-26-Locus Bio Energy.docx",
+      "url": "",
+      "spotify_url": "",
+      "topics": [
+        "Energy Transition",
+        "Industry & Technology"
+      ],
+      "timestamps": {}
+    },
+    {
+      "id": "ep_tic_12_26_del_ornelas",
+      "show": "The IT Crowd",
+      "name": "Del Ornelas",
+      "role": "President & CEO, I AM TRUCKING",
+      "date": "2026-12-01",
+      "file": "TIC-12-26-Del Ornelas.docx",
+      "url": "",
+      "spotify_url": "",
+      "topics": [
+        "Energy Economics",
+        "Oil & Gas"
       ],
       "timestamps": {}
     }
