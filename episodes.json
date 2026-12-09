@@ -35,191 +35,6 @@
   },
   "episodes": [
     {
-      "id": "ep_eep_pwr_hr_viotas",
-      "show": "Energy Espresso",
-      "name": "Patty Finn and Del Hilber",
-      "role": "Viotas (Smart Grid Technology and Demand Side Solutions Company)",
-      "date": "2026-07-27",
-      "file": "EEP_PWR HR_Viotas.docx",
-      "url": "",
-      "spotify_url": "",
-      "topics": [
-        "Energy Economics",
-        "Data Centers & AI"
-      ],
-      "timestamps": {}
-    },
-    {
-      "id": "ep_energy_espresso_pwr_hr",
-      "show": "Energy Espresso",
-      "name": "Travis Simmering",
-      "role": "Power Generation Executive, ProPower",
-      "date": "2026-07-27",
-      "file": "energy espresso pwr hr.docx",
-      "url": "",
-      "spotify_url": "",
-      "topics": [
-        "Energy Transition",
-        "Industry & Technology"
-      ],
-      "timestamps": {}
-    },
-    {
-      "id": "ep_pwr_hr_travis_official_audio",
-      "show": "Energy Espresso",
-      "name": "Travis Simmering",
-      "role": "Co-host, The Power Hour",
-      "date": "2026-07-27",
-      "file": "pwr hr travis official audio.docx",
-      "url": "",
-      "spotify_url": "",
-      "topics": [],
-      "timestamps": {}
-    },
-    {
-      "id": "ep_o360_bill_zartler",
-      "show": "Oil Field 360",
-      "name": "Bill Zartler",
-      "role": "Unknown Title, Unknown Company",
-      "date": "2026-07-27",
-      "file": "O360 Bill Zartler.docx",
-      "url": "",
-      "spotify_url": "",
-      "topics": [
-        "Oil & Gas",
-        "Energy Economics"
-      ],
-      "timestamps": {}
-    },
-    {
-      "id": "ep_of360_03_26_bobby_gallagher",
-      "show": "Oil Field 360",
-      "name": "Bobby Gallagher",
-      "role": "CEO, Deployable Energy",
-      "date": "2026-03-01",
-      "file": "OF360-03-26-Bobby Gallagher.docx",
-      "url": "",
-      "spotify_url": "",
-      "topics": [
-        "Oil & Gas",
-        "Energy Technology"
-      ],
-      "timestamps": {}
-    },
-    {
-      "id": "ep_of360_09_25_soma_somasundaram",
-      "show": "Oil Field 360",
-      "name": "Soma Somasundaram",
-      "role": "Executive Advisor to the CEO, SLB (Schlumberger)",
-      "date": "2025-09-01",
-      "file": "OF360-09-25-Soma Somasundaram.docx",
-      "url": "",
-      "spotify_url": "",
-      "topics": [
-        "Oil & Gas",
-        "Industry & Technology"
-      ],
-      "timestamps": {}
-    },
-    {
-      "id": "ep_pn_07_25_jessica_weinkle",
-      "show": "PetroNoia",
-      "name": "Jessica Weinkle",
-      "role": "Professor, UNC Wilmington",
-      "date": "2025-07-01",
-      "file": "PN-07-25-Jessica Weinkle.docx",
-      "url": "",
-      "spotify_url": "",
-      "topics": [
-        "Climate & Environment",
-        "Energy Policy",
-        "Energy Geopolitics"
-      ],
-      "timestamps": {}
-    },
-    {
-      "id": "ep_pn_08_25_doug_sanridge",
-      "show": "PetroNoia",
-      "name": "Doug Sandridge",
-      "role": "Senior VP, Fulcrum Energy",
-      "date": "2025-08-01",
-      "file": "PN-08-25-Doug Sanridge.docx",
-      "url": "",
-      "spotify_url": "",
-      "topics": [
-        "Oil & Gas",
-        "Nuclear Energy",
-        "Energy Economics",
-        "Energy Policy"
-      ],
-      "timestamps": {}
-    },
-    {
-      "id": "ep_pn_08_25_lyndsey_merrill",
-      "show": "PetroNoia",
-      "name": "Lindsey Merrill Feinberg",
-      "role": "Business Development, Government Relations, Strategic Partnerships, Engine No. 1",
-      "date": "2025-08-01",
-      "file": "PN-08-25-Lyndsey Merrill.docx",
-      "url": "",
-      "spotify_url": "",
-      "topics": [
-        "Energy Policy",
-        "Energy Geopolitics",
-        "Oil & Gas"
-      ],
-      "timestamps": {}
-    },
-    {
-      "id": "ep_petronioa_june_11_esv2_90p_bg_10p",
-      "show": "PetroNoia",
-      "name": "Bob Hayes",
-      "role": "Professor of Health Physics, NC State University",
-      "date": "2026-07-27",
-      "file": "petronioa june 11-esv2-90p-bg-10p.docx",
-      "url": "",
-      "spotify_url": "",
-      "topics": [
-        "Nuclear Energy",
-        "Energy Economics",
-        "Industry & Technology"
-      ],
-      "timestamps": {}
-    },
-    {
-      "id": "ep_tic_10_25_j_slaughter",
-      "show": "The IT Crowd",
-      "name": "J Slaughter",
-      "role": "CIO, Tokyo Marine (former)",
-      "date": "2026-07-27",
-      "file": "TIC-10-25 J Slaughter.docx",
-      "url": "",
-      "spotify_url": "",
-      "topics": [
-        "Data Centers & AI",
-        "Industry & Technology"
-      ],
-      "timestamps": {}
-    },
-    {
-      "id": "ep_tic_xx_xx_corva",
-      "show": "The IT Crowd",
-      "name": "William Fox",
-      "role": "General Manager of Drilling, Korva",
-      "date": "2026-07-27",
-      "file": "TIC-XX-XX-Corva.docx",
-      "url": "https://youtu.be/xXcLXaFID_k",
-      "spotify_url": "",
-      "topics": [
-        "Oil & Gas",
-        "Industry & Technology"
-      ],
-      "timestamps": {
-        "Oil & Gas": "https://youtu.be/xXcLXaFID_k?t=60",
-        "Industry & Technology": "https://youtu.be/xXcLXaFID_k?t=1740"
-      }
-    },
-    {
       "id": "ep_eep_01_26_bosco_and_wicklund",
       "show": "Energy Espresso",
       "name": "Jim Wicklund",
@@ -430,21 +245,6 @@
       }
     },
     {
-      "id": "ep_eep_08_25_john_fischer",
-      "show": "Energy Espresso",
-      "name": "John Fisher",
-      "role": "Managing Partner, National Service Alliance",
-      "date": "2025-08-01",
-      "file": "EEP-08-25-John Fischer.docx",
-      "url": "",
-      "spotify_url": "",
-      "topics": [
-        "Oil & Gas",
-        "Energy Economics"
-      ],
-      "timestamps": {}
-    },
-    {
       "id": "ep_eep_08_25_john_fisher",
       "show": "Energy Espresso",
       "name": "John Fisher",
@@ -460,24 +260,6 @@
       "timestamps": {
         "Oil & Gas": "https://youtu.be/wzd34cX-TK4&t=240",
         "Energy Economics": "https://youtu.be/wzd34cX-TK4&t=300"
-      }
-    },
-    {
-      "id": "ep_eep_08_25_josh_jones",
-      "show": "Energy Espresso",
-      "name": "John Fisher",
-      "role": "Managing Partner, National Service Alliance",
-      "date": "2025-08-01",
-      "file": "EEP-08-25-Josh Jones.docx",
-      "url": "https://youtu.be/MJSRlhKMTpQ",
-      "spotify_url": "",
-      "topics": [
-        "Oil & Gas",
-        "Industry & Technology"
-      ],
-      "timestamps": {
-        "Oil & Gas": "https://youtu.be/MJSRlhKMTpQ&t=240",
-        "Industry & Technology": "https://youtu.be/MJSRlhKMTpQ&t=248"
       }
     },
     {
@@ -560,21 +342,6 @@
         "Oil & Gas",
         "Energy Economics",
         "Data Centers & AI"
-      ],
-      "timestamps": {}
-    },
-    {
-      "id": "ep_eep_29_12_travis_simmering",
-      "show": "Energy Espresso",
-      "name": "Travis Simmering",
-      "role": "Co-host, Energy Espresso",
-      "date": "2026-12-09",
-      "file": "EEP-29-12 Travis Simmering.docx",
-      "url": "",
-      "spotify_url": "",
-      "topics": [
-        "Energy Economics",
-        "Oil & Gas"
       ],
       "timestamps": {}
     },
