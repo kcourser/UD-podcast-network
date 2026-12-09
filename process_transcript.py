@@ -6,7 +6,17 @@ Called by the GitHub Actions workflow when a .docx is pushed to /transcripts.
 Keeps the same logic as bulk_process_all.py for consistency.
 
 Usage:
-  python process_transcript.py <path-to-docx> [show-folder-name]
+  python process_transcript.py <path-to-docx> [show-folder-name] [--old-file NAME] [--refresh]
+
+Default behavior (normal push):
+  - NEW transcript (no entry for this file name): tag it with Claude and add it.
+  - RENAMED transcript (--old-file given): move the old entry to the new file name,
+    keep its name, role, topics, links and timestamps, update id, show and date.
+  - EXISTING entry: leave name, role and topics alone. Only blank url / spotify_url
+    fields are filled in if the transcript now contains a link.
+
+--refresh re-runs Claude tagging and replaces the entry. The workflow only passes it
+when someone starts the "Process Podcast Transcript" workflow by hand with refresh_all.
 """
 
 import os
@@ -236,16 +246,23 @@ def save_data(data: dict):
 # ── Main ──────────────────────────────────────────────────────────────────────
 
 def main():
-    if len(sys.argv) < 2:
-        print("Usage: python process_transcript.py <path-to-docx> [folder-name]")
+    args = sys.argv[1:]
+    refresh = False
+    old_file = ""
+    if "--refresh" in args:
+        refresh = True
+        args.remove("--refresh")
+    if "--old-file" in args:
+        i = args.index("--old-file")
+        old_file = args[i + 1] if i + 1 < len(args) else ""
+        del args[i:i + 2]
+
+    if len(args) < 1:
+        print("Usage: python process_transcript.py <path-to-docx> [folder-name] [--old-file NAME] [--refresh]")
         sys.exit(1)
 
-    if not ANTHROPIC_API_KEY:
-        print("ERROR: ANTHROPIC_API_KEY not set")
-        sys.exit(1)
-
-    docx_path  = Path(sys.argv[1])
-    folder_arg = sys.argv[2].lower() if len(sys.argv) > 2 else ""
+    docx_path  = Path(args[0])
+    folder_arg = args[1].lower() if len(args) > 1 else ""
 
     if not docx_path.exists():
         print(f"ERROR: File not found: {docx_path}")
@@ -259,6 +276,54 @@ def main():
 
     print(f"📄 {docx_path.name}")
     print(f"   Show: {show}  |  Date: {date}  |  Guest hint: {guest_hint}")
+
+    data     = load_data()
+    existing = next((e for e in data["episodes"] if e.get("file") == docx_path.name), None)
+    renamed  = None
+    if not existing and old_file and old_file != docx_path.name:
+        renamed = next((e for e in data["episodes"] if e.get("file") == old_file), None)
+
+    ep_id = "ep_" + re.sub(r'[^a-z0-9]', '_', docx_path.stem.lower())[:40]
+
+    # ── Existing entry, normal push: keep it, only fill blank links ──────────
+    if existing and not refresh:
+        text = extract_text(str(docx_path))
+        urls = extract_urls(text)
+        changed = False
+        for key in ("url", "spotify_url"):
+            if not existing.get(key) and urls[key]:
+                existing[key] = urls[key]
+                changed = True
+        if changed and existing.get("url") and not existing.get("timestamps"):
+            existing["timestamps"] = extract_timestamps(text, existing.get("topics", []), existing["url"])
+        if changed:
+            save_data(data)
+            print("   Existing entry kept; filled in blank link fields only")
+        else:
+            print("   Existing entry kept as is (name, role, topics untouched)")
+        print(f"✅ Done — {len(data['episodes'])} total episodes")
+        return
+
+    # ── Renamed file, normal push: move the old entry, keep its tags ─────────
+    if renamed and not refresh:
+        text = extract_text(str(docx_path))
+        urls = extract_urls(text)
+        renamed["id"]   = ep_id
+        renamed["show"] = show
+        renamed["date"] = date
+        renamed["file"] = docx_path.name
+        for key in ("url", "spotify_url"):
+            if not renamed.get(key) and urls[key]:
+                renamed[key] = urls[key]
+        save_data(data)
+        print(f"   Renamed from '{old_file}'; name, role and topics carried over unchanged")
+        print(f"✅ Done — {len(data['episodes'])} total episodes")
+        return
+
+    # ── New file (or manual refresh): tag with Claude ────────────────────────
+    if not ANTHROPIC_API_KEY:
+        print("ERROR: ANTHROPIC_API_KEY not set")
+        sys.exit(1)
 
     text = extract_text(str(docx_path))
     print(f"   {len(text):,} chars extracted")
@@ -281,12 +346,7 @@ def main():
     if timestamps:
         print(f"   Timestamps: {list(timestamps.keys())}")
 
-    ep_id = "ep_" + re.sub(r'[^a-z0-9]', '_', docx_path.stem.lower())[:40]
-
-    data = load_data()
-    # Replace existing entry for this file
-    data["episodes"] = [ep for ep in data["episodes"] if ep.get("file") != docx_path.name]
-    data["episodes"].append({
+    new_entry = {
         "id":          ep_id,
         "show":        show,
         "name":        guest_name,
@@ -297,7 +357,11 @@ def main():
         "spotify_url": urls['spotify_url'],
         "topics":      topics,
         "timestamps":  timestamps,
-    })
+    }
+    # Drop any entry for this file (refresh) or for the old name (rename + refresh)
+    drop = {docx_path.name, old_file} - {""}
+    data["episodes"] = [ep for ep in data["episodes"] if ep.get("file") not in drop]
+    data["episodes"].append(new_entry)
 
     save_data(data)
     print(f"✅ Done — {len(data['episodes'])} total episodes")

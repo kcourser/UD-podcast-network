@@ -1,10 +1,23 @@
 name: Process Podcast Transcript
 
+# Normal push: only NEW or RENAMED transcripts are processed. Existing entries in
+# episodes.json keep their topics, roles and names.
+# Manual run with refresh_all = true: re-tags EVERY transcript with Claude on purpose.
 on:
   workflow_dispatch:
+    inputs:
+      refresh_all:
+        description: 'Re-run topic tagging (name, role, topics) for ALL transcripts. Overwrites existing tags.'
+        type: boolean
+        default: false
   push:
     paths:
       - 'transcripts/**/*.docx'
+
+# One run at a time so two pushes cannot race on episodes.json
+concurrency:
+  group: process-transcripts
+  cancel-in-progress: false
 
 jobs:
   process:
@@ -16,6 +29,8 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -28,28 +43,51 @@ jobs:
       - name: Find and process transcripts
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          REFRESH_ALL: ${{ github.event.inputs.refresh_all }}
+          BEFORE_SHA: ${{ github.event.before }}
         run: |
-          # Get .docx files changed in this push
-          git diff --name-only HEAD~1 HEAD | grep 'transcripts/.*\.docx' > /tmp/changed_files.txt || true
+          # Only paths that START with transcripts/ count. duplicate-archive/ never matches.
+          : > /tmp/work.tsv   # lines: <new path>|<old file name or empty>|<flag or empty>
 
-          # Fallback: use files listed in the commit (first push with no parent)
-          if [ ! -s /tmp/changed_files.txt ]; then
-            git show --name-only --format="" HEAD | grep 'transcripts/.*\.docx' > /tmp/changed_files.txt || true
+          if [ "$REFRESH_ALL" = "true" ]; then
+            echo "MANUAL REFRESH: re-tagging every transcript"
+            find transcripts -type f -name '*.docx' | sort | while IFS= read -r F; do
+              printf '%s||--refresh\n' "$F" >> /tmp/work.tsv
+            done
+          else
+            # Compare against the commit before the push (covers multi-commit pushes)
+            BASE="$BEFORE_SHA"
+            if [ -z "$BASE" ] || echo "$BASE" | grep -qE '^0+$' || ! git cat-file -e "$BASE^{commit}" 2>/dev/null; then
+              BASE="HEAD~1"
+            fi
+            echo "Diffing $BASE..HEAD"
+            git -c core.quotepath=false diff --name-status -M --diff-filter=AMR "$BASE" HEAD > /tmp/diff.txt || true
+            while IFS=$'\t' read -r STATUS P1 P2; do
+              case "$STATUS" in
+                R*) NEW="$P2"; OLD=$(basename "$P1") ;;
+                *)  NEW="$P1"; OLD="" ;;
+              esac
+              echo "$NEW" | grep -qE '^transcripts/.*\.docx$' || continue
+              printf '%s|%s|\n' "$NEW" "$OLD" >> /tmp/work.tsv
+            done < /tmp/diff.txt
           fi
 
           echo "Files to process:"
-          cat /tmp/changed_files.txt
+          cat /tmp/work.tsv
 
-          while IFS= read -r FILE; do
+          while IFS='|' read -r FILE OLD FLAG; do
             [ -z "$FILE" ] && continue
             if [ -f "$FILE" ]; then
               echo "Processing: $FILE"
               SHOW=$(echo "$FILE" | cut -d'/' -f2)
-              python process_transcript.py "$FILE" "$SHOW"
+              ARGS=()
+              [ -n "$OLD" ] && ARGS+=(--old-file "$OLD")
+              [ -n "$FLAG" ] && ARGS+=("$FLAG")
+              python process_transcript.py "$FILE" "$SHOW" "${ARGS[@]}"
             else
               echo "Skipping (not found): $FILE"
             fi
-          done < /tmp/changed_files.txt
+          done < /tmp/work.tsv
 
       - name: Commit updated episodes.json
         run: |
@@ -62,7 +100,6 @@ jobs:
           fi
           git commit -m "Update episodes.json [automated]"
           # Retry loop: pull --rebase then push, up to 5 attempts
-          # Handles concurrent runs that all try to push episodes.json at once
           for i in 1 2 3 4 5; do
             git pull --rebase origin main && git push && break
             echo "Push failed (attempt $i), retrying in $((i * 3))s..."
