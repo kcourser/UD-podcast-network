@@ -2541,24 +2541,6 @@
       }
     },
     {
-      "id": "ep_tic_10_15_j_slaughter",
-      "show": "The IT Crowd",
-      "name": "J Slaughter",
-      "role": "CIO, Tokyo Marine",
-      "date": "2015-10-01",
-      "file": "TIC-10-15-J Slaughter.docx",
-      "url": "https://youtu.be/_CWMvj93MW8",
-      "spotify_url": "",
-      "topics": [
-        "Data Centers & AI",
-        "ESG & Finance"
-      ],
-      "timestamps": {
-        "Data Centers & AI": "https://youtu.be/_CWMvj93MW8&t=241",
-        "ESG & Finance": "https://youtu.be/_CWMvj93MW8&t=444"
-      }
-    },
-    {
       "id": "ep_tic_10_25_aqeel_shahid",
       "show": "The IT Crowd",
       "name": "Aqeel Shahid",
