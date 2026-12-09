@@ -409,44 +409,6 @@
       }
     },
     {
-      "id": "ep_eep_07_26_marshall_adkins",
-      "show": "Energy Espresso",
-      "name": "Marshall Adkins",
-      "role": "Head of Energy Investment Banking, Raymond James",
-      "date": "2026-11-19",
-      "file": "EEP-07-26 Marshall Adkins.docx",
-      "url": "https://youtu.be/k-dhMb8jTJQ",
-      "spotify_url": "",
-      "topics": [
-        "Oil & Gas",
-        "Energy Geopolitics",
-        "Energy Economics"
-      ],
-      "timestamps": {
-        "Oil & Gas": "https://youtu.be/k-dhMb8jTJQ&t=60",
-        "Energy Geopolitics": "https://youtu.be/k-dhMb8jTJQ&t=52",
-        "Energy Economics": "https://youtu.be/k-dhMb8jTJQ&t=60"
-      }
-    },
-    {
-      "id": "ep_eep_08_25_josh_jones",
-      "show": "Energy Espresso",
-      "name": "John Fisher",
-      "role": "Managing Partner, National Service Alliance",
-      "date": "2026-11-19",
-      "file": "EEP-08-25 Josh Jones.docx",
-      "url": "https://youtu.be/MJSRlhKMTpQ",
-      "spotify_url": "",
-      "topics": [
-        "Oil & Gas",
-        "Energy Economics"
-      ],
-      "timestamps": {
-        "Oil & Gas": "https://youtu.be/MJSRlhKMTpQ&t=240",
-        "Energy Economics": "https://youtu.be/MJSRlhKMTpQ&t=300"
-      }
-    },
-    {
       "id": "ep_eep_08_25_john_fischer",
       "show": "Energy Espresso",
       "name": "John Fisher",
@@ -545,18 +507,6 @@
         "Energy Economics",
         "Oil & Gas"
       ],
-      "timestamps": {}
-    },
-    {
-      "id": "ep_eep_9_25_travis_simmering",
-      "show": "Energy Espresso",
-      "name": "Travis Simmering",
-      "role": "Unknown/Not specified",
-      "date": "2026-11-19",
-      "file": "EEP-9-25-Travis Simmering.docx",
-      "url": "https://youtu.be/OIiSUPcfDo4",
-      "spotify_url": "",
-      "topics": [],
       "timestamps": {}
     },
     {
@@ -1853,23 +1803,6 @@
       }
     },
     {
-      "id": "ep_pn_08_26_mike_umbro",
-      "show": "PetroNoia",
-      "name": "Mike Umbro",
-      "role": "Finance and Development Professional, Geothermal Project Developer",
-      "date": "2026-11-19",
-      "file": "PN-08-26 Mike Umbro.docx",
-      "url": "",
-      "spotify_url": "",
-      "topics": [
-        "Geothermal & Storage",
-        "Oil & Gas",
-        "Energy Transition",
-        "ESG & Finance"
-      ],
-      "timestamps": {}
-    },
-    {
       "id": "ep_pn_08_26_osama_rizvi",
       "show": "PetroNoia",
       "name": "Osama Rizvi",
@@ -2227,24 +2160,6 @@
       }
     },
     {
-      "id": "ep_tep_07_20_stephen_preng",
-      "show": "The Energy Pipeline",
-      "name": "Stephen Preng",
-      "role": "Consultant and Practice Leader of Global Energy Services, Prange and Associates",
-      "date": "2026-11-19",
-      "file": "TEP-07-20 Stephen Preng.docx",
-      "url": "https://youtu.be/AYXEF143jLE",
-      "spotify_url": "",
-      "topics": [
-        "Oil & Gas",
-        "Energy Economics"
-      ],
-      "timestamps": {
-        "Oil & Gas": "https://youtu.be/AYXEF143jLE&t=181",
-        "Energy Economics": "https://youtu.be/AYXEF143jLE&t=886"
-      }
-    },
-    {
       "id": "ep_tep_08_26_mark_immekus",
       "show": "The Energy Pipeline",
       "name": "Mark Immekus",
@@ -2466,24 +2381,6 @@
         "Oil & Gas": "https://youtu.be/2SqW3KINupo&t=80",
         "Data Centers & AI": "https://youtu.be/2SqW3KINupo&t=583",
         "Industry & Technology": "https://youtu.be/2SqW3KINupo&t=60"
-      }
-    },
-    {
-      "id": "ep_tic_04_25_ken_mills",
-      "show": "The IT Crowd",
-      "name": "Ken Mills",
-      "role": "President, Intelisys",
-      "date": "2026-11-19",
-      "file": "TIC-04-25 Ken Mills.docx",
-      "url": "https://youtu.be/2ubuZoJAJAs",
-      "spotify_url": "",
-      "topics": [
-        "Energy Economics",
-        "Oil & Gas"
-      ],
-      "timestamps": {
-        "Energy Economics": "https://youtu.be/2ubuZoJAJAs&t=205",
-        "Oil & Gas": "https://youtu.be/2ubuZoJAJAs&t=205"
       }
     },
     {
