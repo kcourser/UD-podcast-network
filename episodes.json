@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-11-19T22:52:17.866004Z",
+    "generated": "2026-12-09T19:01:37.395514Z",
     "shows": [
       "PetroNoia",
       "Oil Field 360",
@@ -239,7 +239,7 @@
       "id": "ep_eep_03_25_neil_rogerson",
       "show": "Energy Espresso",
       "name": "Neil Rogerson",
-      "role": "Leadership role, Hunting Subsea Technology",
+      "role": "Executive, Hunting Subsea Technology",
       "date": "2025-03-01",
       "file": "EEP-03-25-Neil Rogerson.docx",
       "url": "",
@@ -269,7 +269,7 @@
       "id": "ep_eep_03_26_jan_stuart",
       "show": "Energy Espresso",
       "name": "Jan Stuart",
-      "role": "Energy Price Analyst, Piper",
+      "role": "Energy Analyst, Piper Sandler",
       "date": "2026-03-01",
       "file": "EEP-03-26-Jan Stuart.docx",
       "url": "https://youtu.be/dwqlY2zuOWs",
@@ -309,7 +309,7 @@
       "id": "ep_eep_04_25_george_jackson",
       "show": "Energy Espresso",
       "name": "George Jackson",
-      "role": "Executive, Revolution Power Solutions (backed by EEO Group and Waukesha/Ine\u014d)",
+      "role": "Executive, Revolution Power Solutions (backed by Ino/EEO Group and Waukesha)",
       "date": "2025-04-01",
       "file": "EEP-04-25-George Jackson.docx",
       "url": "",
@@ -350,8 +350,7 @@
       "spotify_url": "https://open.spotify.com/episode/6mRlAboaGOIrEdfEm5m2Qu?si=377a0a34fda54ea9",
       "topics": [
         "Energy Transition",
-        "Energy Economics",
-        "Oil & Gas"
+        "Energy Economics"
       ],
       "timestamps": {}
     },
@@ -359,7 +358,7 @@
       "id": "ep_eep_04_25_travis_simmering",
       "show": "Energy Espresso",
       "name": "Travis Simmering",
-      "role": "Power Business Leader, Pro Power",
+      "role": "Power Generation Business Leader, Pro Power",
       "date": "2025-04-01",
       "file": "EEP-04-25-Travis Simmering.docx",
       "url": "https://youtu.be/PbFpAtHFFg4",
@@ -376,18 +375,20 @@
     {
       "id": "ep_eep_04_26_raimondo_giavi_carlo_luzzatto_",
       "show": "Energy Espresso",
-      "name": "Raimondo Giavi",
-      "role": "Vice President of Hydrogen and its Derivatives, Baker Hughes",
+      "name": "Raimondo Giavi, Carlo Luzzatto, Claire Wright",
+      "role": "Vice President of Hydrogen and Derivatives at Baker Hughes, CEO at Rena, SVP of Hawar Ocean Europe",
       "date": "2026-04-01",
       "file": "EEP-04-26-Raimondo Giavi Carlo Luzzatto Claire Wright.docx",
       "url": "https://youtu.be/gLUG2ZFvboY",
       "spotify_url": "",
       "topics": [
         "Energy Transition",
+        "Energy Policy",
         "Energy Economics"
       ],
       "timestamps": {
         "Energy Transition": "https://youtu.be/gLUG2ZFvboY&t=360",
+        "Energy Policy": "https://youtu.be/gLUG2ZFvboY&t=98",
         "Energy Economics": "https://youtu.be/gLUG2ZFvboY&t=396"
       }
     },
@@ -406,6 +407,26 @@
       ],
       "timestamps": {
         "Oil & Gas": "https://youtu.be/iqYeBob7_-M&t=145"
+      }
+    },
+    {
+      "id": "ep_eep_07_26_marshall_adkins",
+      "show": "Energy Espresso",
+      "name": "Marshall Adkins",
+      "role": "Head of Energy Investment Banking, Raymond James",
+      "date": "2026-07-01",
+      "file": "EEP-07-26-Marshall Adkins.docx",
+      "url": "https://youtu.be/k-dhMb8jTJQ",
+      "spotify_url": "",
+      "topics": [
+        "Oil & Gas",
+        "Energy Geopolitics",
+        "Energy Economics"
+      ],
+      "timestamps": {
+        "Oil & Gas": "https://youtu.be/k-dhMb8jTJQ&t=60",
+        "Energy Geopolitics": "https://youtu.be/k-dhMb8jTJQ&t=52",
+        "Energy Economics": "https://youtu.be/k-dhMb8jTJQ&t=60"
       }
     },
     {
@@ -442,28 +463,48 @@
       }
     },
     {
+      "id": "ep_eep_08_25_josh_jones",
+      "show": "Energy Espresso",
+      "name": "John Fisher",
+      "role": "Managing Partner, National Service Alliance",
+      "date": "2025-08-01",
+      "file": "EEP-08-25-Josh Jones.docx",
+      "url": "https://youtu.be/MJSRlhKMTpQ",
+      "spotify_url": "",
+      "topics": [
+        "Oil & Gas",
+        "Industry & Technology"
+      ],
+      "timestamps": {
+        "Oil & Gas": "https://youtu.be/MJSRlhKMTpQ&t=240",
+        "Industry & Technology": "https://youtu.be/MJSRlhKMTpQ&t=248"
+      }
+    },
+    {
       "id": "ep_eep_09_25_del_hilber",
       "show": "Energy Espresso",
       "name": "Del Hilber",
-      "role": "Founder/Consultant, Tis (formerly involved with Constellation Energy and demand response/demand side management)",
+      "role": "Founder/Consultant, Tis (formerly involved with C Power and Constellation Energy)",
       "date": "2025-09-01",
       "file": "EEP-09-25-Del Hilber.docx",
       "url": "https://youtu.be/R4lKlQuBBjQ",
       "spotify_url": "",
       "topics": [
         "Energy Economics",
-        "Energy Policy"
+        "Energy Policy",
+        "Data Centers & AI"
       ],
       "timestamps": {
         "Energy Economics": "https://youtu.be/R4lKlQuBBjQ&t=378",
-        "Energy Policy": "https://youtu.be/R4lKlQuBBjQ&t=1594"
+        "Energy Policy": "https://youtu.be/R4lKlQuBBjQ&t=1594",
+        "Data Centers & AI": "https://youtu.be/R4lKlQuBBjQ&t=180"
       }
     },
     {
       "id": "ep_eep_09_25_peter_cook",
       "show": "Energy Espresso",
       "name": "Peter Cook",
-      "role": "Founder, Permian Power Connection",
+      "role": "Founder/Organizer, Permian Power Connection",
       "date": "2025-09-01",
       "file": "EEP-09-25-Peter Cook.docx",
       "url": "https://youtu.be/pjv0Ag-RUys",
@@ -480,10 +521,22 @@
       }
     },
     {
+      "id": "ep_eep_09_25_travis_simmering",
+      "show": "Energy Espresso",
+      "name": "Travis Simmering",
+      "role": "Unknown Title, Unknown Company",
+      "date": "2025-09-01",
+      "file": "EEP-09-25-Travis Simmering.docx",
+      "url": "https://youtu.be/OIiSUPcfDo4",
+      "spotify_url": "",
+      "topics": [],
+      "timestamps": {}
+    },
+    {
       "id": "ep_eep_12_25_josh_jones",
       "show": "Energy Espresso",
       "name": "Josh Jones",
-      "role": "Leadership (Apex)",
+      "role": "Representative, Apex",
       "date": "2025-12-01",
       "file": "EEP-12-25-Josh Jones.docx",
       "url": "",
@@ -495,11 +548,27 @@
       "timestamps": {}
     },
     {
+      "id": "ep_eep_12_26_joe_hoepfl_and_joe_buchanan",
+      "show": "Energy Espresso",
+      "name": "Joe Hoepfl and Joe Buchanan",
+      "role": "Investment Bankers, PPHB",
+      "date": "2026-12-01",
+      "file": "EEP-12-26-Joe Hoepfl and Joe Buchanan.docx",
+      "url": "",
+      "spotify_url": "",
+      "topics": [
+        "Oil & Gas",
+        "Energy Economics",
+        "Data Centers & AI"
+      ],
+      "timestamps": {}
+    },
+    {
       "id": "ep_eep_29_12_travis_simmering",
       "show": "Energy Espresso",
       "name": "Travis Simmering",
       "role": "Co-host, Energy Espresso",
-      "date": "2026-11-19",
+      "date": "2026-12-09",
       "file": "EEP-29-12 Travis Simmering.docx",
       "url": "",
       "spotify_url": "",
@@ -520,7 +589,7 @@
       "spotify_url": "",
       "topics": [
         "Oil & Gas",
-        "Energy Economics"
+        "Industry & Technology"
       ],
       "timestamps": {}
     },
@@ -555,6 +624,22 @@
       "timestamps": {}
     },
     {
+      "id": "ep_ibo_11_26__bill_zartler",
+      "show": "In Basin Observations",
+      "name": "Bill Zartler",
+      "role": "Founder, Co-CEO, and Chairman, Solaris Energy Infrastructure",
+      "date": "2026-11-01",
+      "file": "IBO-11-26- Bill Zartler.docx",
+      "url": "",
+      "spotify_url": "",
+      "topics": [
+        "Oil & Gas",
+        "Energy Transition",
+        "Data Centers & AI"
+      ],
+      "timestamps": {}
+    },
+    {
       "id": "ep_ibo_11_26_ch_robinson_ryan_hammett",
       "show": "In Basin Observations",
       "name": "Ryan Hammett",
@@ -566,6 +651,21 @@
       "topics": [
         "Energy Economics",
         "Energy Geopolitics"
+      ],
+      "timestamps": {}
+    },
+    {
+      "id": "ep_ibo_11_26_wes_finch",
+      "show": "In Basin Observations",
+      "name": "Wes Finch",
+      "role": "Co-founder and CEO, Crosscut Natural Gas",
+      "date": "2026-11-01",
+      "file": "IBO-11-26-Wes Finch.docx",
+      "url": "",
+      "spotify_url": "",
+      "topics": [
+        "Natural Gas",
+        "Energy Economics"
       ],
       "timestamps": {}
     },
@@ -591,7 +691,7 @@
       "id": "ep_of360_02_26_amerino_gatti",
       "show": "Oil Field 360",
       "name": "Amerino Gatti",
-      "role": "Executive President of Oilfield Services, Baker Hughes",
+      "role": "Executive President of Baker Hughes Oilfield Services, Baker Hughes",
       "date": "2026-02-01",
       "file": "OF360-02-26-Amerino Gatti.docx",
       "url": "https://youtu.be/rP_ppcp_Tjs",
@@ -688,11 +788,11 @@
       "spotify_url": "",
       "topics": [
         "Oil & Gas",
-        "Industry & Technology"
+        "Energy Economics"
       ],
       "timestamps": {
         "Oil & Gas": "https://youtu.be/D4jkktlZT7k&t=25",
-        "Industry & Technology": "https://youtu.be/D4jkktlZT7k&t=120"
+        "Energy Economics": "https://youtu.be/D4jkktlZT7k&t=83"
       }
     },
     {
@@ -706,11 +806,13 @@
       "spotify_url": "",
       "topics": [
         "Energy Transition",
-        "Geothermal & Storage"
+        "Geothermal & Storage",
+        "Industry & Technology"
       ],
       "timestamps": {
         "Energy Transition": "https://youtu.be/yvbxn4ZvPGk&t=2460",
-        "Geothermal & Storage": "https://youtu.be/yvbxn4ZvPGk&t=321"
+        "Geothermal & Storage": "https://youtu.be/yvbxn4ZvPGk&t=321",
+        "Industry & Technology": "https://youtu.be/yvbxn4ZvPGk&t=140"
       }
     },
     {
@@ -768,7 +870,7 @@
       "id": "ep_of360_04_26_john_schmitz",
       "show": "Oil Field 360",
       "name": "John Schmitz",
-      "role": "Chairman and CEO, Select Water Solutions; Managing Partner, B 29 Investments",
+      "role": "Chairman and CEO, Select Water Solutions; Managing Partner, B29 Investments",
       "date": "2026-04-01",
       "file": "OF360-04-26-John Schmitz.docx",
       "url": "https://youtu.be/sauikeWiAOw",
@@ -877,11 +979,13 @@
       "spotify_url": "",
       "topics": [
         "Oil & Gas",
-        "Energy Economics"
+        "Energy Economics",
+        "Industry & Technology"
       ],
       "timestamps": {
         "Oil & Gas": "https://youtu.be/bg8XRn8scT4&t=25",
-        "Energy Economics": "https://youtu.be/bg8XRn8scT4&t=83"
+        "Energy Economics": "https://youtu.be/bg8XRn8scT4&t=83",
+        "Industry & Technology": "https://youtu.be/bg8XRn8scT4&t=25"
       }
     },
     {
@@ -1107,13 +1211,11 @@
       "spotify_url": "",
       "topics": [
         "Oil & Gas",
-        "Energy Economics",
-        "Industry & Technology"
+        "Energy Economics"
       ],
       "timestamps": {
         "Oil & Gas": "https://youtu.be/5NyIw7UPKJU&t=275",
-        "Energy Economics": "https://youtu.be/5NyIw7UPKJU&t=490",
-        "Industry & Technology": "https://youtu.be/5NyIw7UPKJU&t=490"
+        "Energy Economics": "https://youtu.be/5NyIw7UPKJU&t=490"
       }
     },
     {
@@ -1172,11 +1274,11 @@
       "spotify_url": "",
       "topics": [
         "Oil & Gas",
-        "Energy Economics"
+        "Industry & Technology"
       ],
       "timestamps": {
         "Oil & Gas": "https://youtu.be/QITl8fp2FA0&t=146",
-        "Energy Economics": "https://youtu.be/QITl8fp2FA0&t=420"
+        "Industry & Technology": "https://youtu.be/QITl8fp2FA0&t=146"
       }
     },
     {
@@ -1231,10 +1333,25 @@
       "timestamps": {}
     },
     {
+      "id": "ep_of360_11_26_trey_adams",
+      "show": "Oil Field 360",
+      "name": "Trey Adams",
+      "role": "CEO, H&P",
+      "date": "2026-11-01",
+      "file": "OF360-11-26-Trey Adams.docx",
+      "url": "",
+      "spotify_url": "",
+      "topics": [
+        "Oil & Gas",
+        "Energy Economics"
+      ],
+      "timestamps": {}
+    },
+    {
       "id": "ep_of360_12_25_bill_zartler",
       "show": "Oil Field 360",
       "name": "Bill Zartler",
-      "role": "Unknown (not specified in transcript)",
+      "role": "Unknown Title, Unknown Company",
       "date": "2025-12-01",
       "file": "OF360-12-25-Bill Zartler.docx",
       "url": "",
@@ -1285,7 +1402,7 @@
       "id": "ep_of360_12_25_rick_perry",
       "show": "Oil Field 360",
       "name": "Rick Perry",
-      "role": "Governor, State of Texas",
+      "role": "Governor, State of Texas (former)",
       "date": "2025-12-01",
       "file": "OF360-12-25-Rick Perry.docx",
       "url": "https://youtu.be/2HrWINsObTU",
@@ -1321,7 +1438,7 @@
       "id": "ep_pn_02_26_marcella_burke",
       "show": "PetroNoia",
       "name": "Marcella Burke",
-      "role": "Founder & Attorney, Burke Law Group",
+      "role": "Attorney/Founder, Burke Law Group",
       "date": "2026-02-01",
       "file": "PN-02-26-Marcella Burke.docx",
       "url": "https://youtu.be/nLDtgFU2uFg",
@@ -1366,11 +1483,13 @@
       "spotify_url": "",
       "topics": [
         "Oil & Gas",
-        "Energy Economics"
+        "Energy Economics",
+        "Industry & Technology"
       ],
       "timestamps": {
         "Oil & Gas": "https://youtu.be/sZbB_baJWvg&t=73",
-        "Energy Economics": "https://youtu.be/sZbB_baJWvg&t=180"
+        "Energy Economics": "https://youtu.be/sZbB_baJWvg&t=180",
+        "Industry & Technology": "https://youtu.be/sZbB_baJWvg&t=60"
       }
     },
     {
@@ -1386,13 +1505,13 @@
         "Oil & Gas",
         "Energy Policy",
         "Climate & Environment",
-        "ESG & Finance"
+        "Energy Transition"
       ],
       "timestamps": {
         "Oil & Gas": "https://youtu.be/HliYRjPcBYE&t=201",
         "Energy Policy": "https://youtu.be/HliYRjPcBYE&t=20",
         "Climate & Environment": "https://youtu.be/HliYRjPcBYE&t=20",
-        "ESG & Finance": "https://youtu.be/HliYRjPcBYE&t=900"
+        "Energy Transition": "https://youtu.be/HliYRjPcBYE&t=350"
       }
     },
     {
@@ -1407,7 +1526,7 @@
       "topics": [
         "Energy Policy",
         "ESG & Finance",
-        "Energy Economics"
+        "Energy Transition"
       ],
       "timestamps": {}
     },
@@ -1555,18 +1674,20 @@
       "spotify_url": "",
       "topics": [
         "Energy Transition",
-        "ESG & Finance"
+        "ESG & Finance",
+        "Energy Economics"
       ],
       "timestamps": {
         "Energy Transition": "https://youtu.be/hfZxHMxN7NI&t=60",
-        "ESG & Finance": "https://youtu.be/hfZxHMxN7NI&t=125"
+        "ESG & Finance": "https://youtu.be/hfZxHMxN7NI&t=125",
+        "Energy Economics": "https://youtu.be/hfZxHMxN7NI&t=473"
       }
     },
     {
       "id": "ep_pn_05_26_xgs_and_baker_hughes",
       "show": "PetroNoia",
       "name": "Ahmad Eldemerdash and Ghazal Izadi",
-      "role": "Ahmad Eldemerdash: Leader of Climate Technology Solutions, Baker Hughes; Ghazal Izadi: Entrepreneur/Founder, Next Generation Geothermal Company (formerly Baker Hughes)",
+      "role": "Ahmad Eldemerdash: Leader of Climate Technology Solution, Baker Hughes; Ghazal Izadi: Entrepreneur, Next Generation Geothermal Company (formerly Baker Hughes)",
       "date": "2026-05-01",
       "file": "PN-05-26-XGS and Baker Hughes.docx",
       "url": "https://youtu.be/ky55qJ3uFcM",
@@ -1608,20 +1729,22 @@
       "id": "ep_pn_06_25_bob_stout",
       "show": "PetroNoia",
       "name": "Bob Stout",
-      "role": "Senior Fellow, Duke Nicolet Institute; Former Vice President and Head of Regulatory Affairs and Policy, BP",
+      "role": "Former Vice President and Head of Regulatory Affairs and Policy, BP; Senior Fellow, Duke Nicolet Institute and Future 500",
       "date": "2025-06-01",
       "file": "PN-06-25-Bob Stout.docx",
       "url": "https://youtu.be/LVnsy4B_9PU",
       "spotify_url": "",
       "topics": [
-        "Energy Policy",
         "Oil & Gas",
-        "Energy Transition"
+        "Energy Policy",
+        "Energy Transition",
+        "Energy Economics"
       ],
       "timestamps": {
-        "Energy Policy": "https://youtu.be/LVnsy4B_9PU&t=43",
         "Oil & Gas": "https://youtu.be/LVnsy4B_9PU&t=66",
-        "Energy Transition": "https://youtu.be/LVnsy4B_9PU&t=120"
+        "Energy Policy": "https://youtu.be/LVnsy4B_9PU&t=43",
+        "Energy Transition": "https://youtu.be/LVnsy4B_9PU&t=120",
+        "Energy Economics": "https://youtu.be/LVnsy4B_9PU&t=201"
       }
     },
     {
@@ -1635,13 +1758,11 @@
       "spotify_url": "",
       "topics": [
         "Nuclear Energy",
-        "Energy Economics",
-        "Data Centers & AI"
+        "Energy Economics"
       ],
       "timestamps": {
         "Nuclear Energy": "https://youtu.be/eBHm2Fqf8TA&t=23",
-        "Energy Economics": "https://youtu.be/eBHm2Fqf8TA&t=199",
-        "Data Centers & AI": "https://youtu.be/eBHm2Fqf8TA&t=3720"
+        "Energy Economics": "https://youtu.be/eBHm2Fqf8TA&t=199"
       }
     },
     {
@@ -1655,18 +1776,20 @@
       "spotify_url": "",
       "topics": [
         "Data Centers & AI",
-        "Nuclear Energy"
+        "Nuclear Energy",
+        "Energy Economics"
       ],
       "timestamps": {
         "Data Centers & AI": "https://youtu.be/PLg3ilo31Ms&t=22",
-        "Nuclear Energy": "https://youtu.be/PLg3ilo31Ms&t=155"
+        "Nuclear Energy": "https://youtu.be/PLg3ilo31Ms&t=155",
+        "Energy Economics": "https://youtu.be/PLg3ilo31Ms&t=796"
       }
     },
     {
       "id": "ep_pn_06_25_scott_tinker",
       "show": "PetroNoia",
       "name": "Scott Tinker",
-      "role": "Director, Bureau of Economic Geology, University of Texas at Austin",
+      "role": "Director, Bureau of Economic Geology at UT Austin",
       "date": "2025-06-01",
       "file": "PN-06-25-Scott Tinker.docx",
       "url": "https://youtu.be/AjKDyFkHvK0",
@@ -1674,13 +1797,11 @@
       "topics": [
         "Energy Policy",
         "Oil & Gas",
-        "Energy Transition",
         "Energy Economics"
       ],
       "timestamps": {
         "Energy Policy": "https://youtu.be/AjKDyFkHvK0&t=540",
         "Oil & Gas": "https://youtu.be/AjKDyFkHvK0&t=120",
-        "Energy Transition": "https://youtu.be/AjKDyFkHvK0&t=780",
         "Energy Economics": "https://youtu.be/AjKDyFkHvK0&t=180"
       }
     },
@@ -1695,13 +1816,13 @@
       "spotify_url": "",
       "topics": [
         "Data Centers & AI",
-        "Energy Transition",
-        "Energy Economics"
+        "Energy Economics",
+        "Energy Transition"
       ],
       "timestamps": {
         "Data Centers & AI": "https://youtu.be/wBQv9UPne_M&t=91",
-        "Energy Transition": "https://youtu.be/wBQv9UPne_M&t=60",
-        "Energy Economics": "https://youtu.be/wBQv9UPne_M&t=309"
+        "Energy Economics": "https://youtu.be/wBQv9UPne_M&t=309",
+        "Energy Transition": "https://youtu.be/wBQv9UPne_M&t=60"
       }
     },
     {
@@ -1754,12 +1875,12 @@
       "topics": [
         "Oil & Gas",
         "Nuclear Energy",
-        "Energy Transition"
+        "Energy Economics"
       ],
       "timestamps": {
         "Oil & Gas": "https://youtu.be/6N9nIQJ3gm8&t=38",
         "Nuclear Energy": "https://youtu.be/6N9nIQJ3gm8&t=142",
-        "Energy Transition": "https://youtu.be/6N9nIQJ3gm8&t=360"
+        "Energy Economics": "https://youtu.be/6N9nIQJ3gm8&t=1081"
       }
     },
     {
@@ -1786,7 +1907,7 @@
       "id": "ep_pn_08_25_lindsey_merrill",
       "show": "PetroNoia",
       "name": "Lindsey Merrill Feinberg",
-      "role": "Business Development, Government Relations, Strategic Partnerships, Engine No. 1",
+      "role": "Business Development, Government Relations, Strategic Partnerships - Engine No. 1",
       "date": "2025-08-01",
       "file": "PN-08-25-Lindsey Merrill.docx",
       "url": "https://youtu.be/0ZKGSIX_YY8",
@@ -1803,6 +1924,22 @@
       }
     },
     {
+      "id": "ep_pn_08_26_mike_umbro",
+      "show": "PetroNoia",
+      "name": "Mike Umbro",
+      "role": "Finance and Development Professional, Geothermal Project Developer",
+      "date": "2026-08-01",
+      "file": "PN-08-26-Mike Umbro.docx",
+      "url": "",
+      "spotify_url": "",
+      "topics": [
+        "Geothermal & Storage",
+        "Oil & Gas",
+        "Energy Transition"
+      ],
+      "timestamps": {}
+    },
+    {
       "id": "ep_pn_08_26_osama_rizvi",
       "show": "PetroNoia",
       "name": "Osama Rizvi",
@@ -1814,7 +1951,8 @@
       "topics": [
         "Energy Geopolitics",
         "Energy Transition",
-        "Energy Economics"
+        "Energy Economics",
+        "Climate & Environment"
       ],
       "timestamps": {}
     },
@@ -1869,13 +2007,13 @@
         "Oil & Gas",
         "Energy Transition",
         "Climate & Environment",
-        "Energy Economics"
+        "Energy Policy"
       ],
       "timestamps": {
         "Oil & Gas": "https://youtu.be/HEIQI6Sbhf8&t=91",
         "Energy Transition": "https://youtu.be/HEIQI6Sbhf8&t=572",
         "Climate & Environment": "https://youtu.be/HEIQI6Sbhf8&t=68",
-        "Energy Economics": "https://youtu.be/HEIQI6Sbhf8&t=300"
+        "Energy Policy": "https://youtu.be/HEIQI6Sbhf8&t=196"
       }
     },
     {
@@ -1898,7 +2036,7 @@
       "id": "ep_pn_11_26__marcella___anne",
       "show": "PetroNoia",
       "name": "Marcella Burke and Anne Austin",
-      "role": "Managing Partner and Senior Advisor on Law and Policy, Burke Law Group",
+      "role": "Managing Partner and Senior Advisor, Burke Law Group",
       "date": "2026-11-01",
       "file": "PN-11-26- Marcella & Anne.docx",
       "url": "",
@@ -1906,6 +2044,22 @@
       "topics": [
         "Energy Policy",
         "Energy Geopolitics"
+      ],
+      "timestamps": {}
+    },
+    {
+      "id": "ep_pn_11_26__nick_loris",
+      "show": "PetroNoia",
+      "name": "Nick Loris",
+      "role": "President, C3 Solutions",
+      "date": "2026-11-01",
+      "file": "PN-11-26- Nick Loris.docx",
+      "url": "",
+      "spotify_url": "",
+      "topics": [
+        "Energy Policy",
+        "Climate & Environment",
+        "Energy Economics"
       ],
       "timestamps": {}
     },
@@ -1921,12 +2075,14 @@
       "topics": [
         "Energy Policy",
         "Oil & Gas",
-        "Energy Economics"
+        "Energy Transition",
+        "Data Centers & AI"
       ],
       "timestamps": {
         "Energy Policy": "https://youtu.be/wRfIgxuabqs&t=20",
         "Oil & Gas": "https://youtu.be/wRfIgxuabqs&t=133",
-        "Energy Economics": "https://youtu.be/wRfIgxuabqs&t=212"
+        "Energy Transition": "https://youtu.be/wRfIgxuabqs&t=1380",
+        "Data Centers & AI": "https://youtu.be/wRfIgxuabqs&t=300"
       }
     },
     {
@@ -1939,15 +2095,31 @@
       "url": "https://youtu.be/oj0TP94y19I",
       "spotify_url": "",
       "topics": [
+        "Energy Transition",
         "Geothermal & Storage",
-        "Energy Policy",
-        "Energy Transition"
+        "Energy Policy"
       ],
       "timestamps": {
+        "Energy Transition": "https://youtu.be/oj0TP94y19I&t=285",
         "Geothermal & Storage": "https://youtu.be/oj0TP94y19I&t=733",
-        "Energy Policy": "https://youtu.be/oj0TP94y19I&t=20",
-        "Energy Transition": "https://youtu.be/oj0TP94y19I&t=285"
+        "Energy Policy": "https://youtu.be/oj0TP94y19I&t=20"
       }
+    },
+    {
+      "id": "ep_pn_12_26_josiah_neeley",
+      "show": "PetroNoia",
+      "name": "Josiah Neeley",
+      "role": "Senior Fellow, R Street",
+      "date": "2026-12-01",
+      "file": "PN-12-26-Josiah Neeley.docx",
+      "url": "",
+      "spotify_url": "",
+      "topics": [
+        "Energy Policy",
+        "Oil & Gas",
+        "Energy Economics"
+      ],
+      "timestamps": {}
     },
     {
       "id": "ep_tep_02_26_andy_publes",
@@ -1986,14 +2158,14 @@
       "id": "ep_tep_03_26_dave_bosco",
       "show": "The Energy Pipeline",
       "name": "Dave Bosco",
-      "role": "Vice President of Power, ProPower",
+      "role": "Vice President of Power, Pro Power",
       "date": "2026-03-01",
       "file": "TEP-03-26-Dave Bosco.docx",
       "url": "",
       "spotify_url": "",
       "topics": [
-        "Energy Transition",
         "Energy Economics",
+        "Energy Transition",
         "Data Centers & AI"
       ],
       "timestamps": {}
@@ -2145,7 +2317,7 @@
       "id": "ep_tep_06_26_molly_determan_and_tim_tarpley",
       "show": "The Energy Pipeline",
       "name": "Molly Determan and Tim Tarpley",
-      "role": "Co-CEOs, Energy Workforce Technology Council (EWTC)",
+      "role": "Co-CEOs, Energy Workforce Technology Council",
       "date": "2026-06-01",
       "file": "TEP-06-26-Molly Determan and Tim Tarpley.docx",
       "url": "https://youtu.be/o36WUdsP3WI",
@@ -2157,6 +2329,24 @@
       "timestamps": {
         "Energy Policy": "https://youtu.be/o36WUdsP3WI&t=144",
         "Oil & Gas": "https://youtu.be/o36WUdsP3WI&t=60"
+      }
+    },
+    {
+      "id": "ep_tep_07_26_stephen_preng",
+      "show": "The Energy Pipeline",
+      "name": "Stephen Preng",
+      "role": "Consultant and Practice Leader of Global Energy Services, Prange and Associates",
+      "date": "2026-07-01",
+      "file": "TEP-07-26-Stephen Preng.docx",
+      "url": "https://youtu.be/AYXEF143jLE",
+      "spotify_url": "",
+      "topics": [
+        "Oil & Gas",
+        "Energy Economics"
+      ],
+      "timestamps": {
+        "Oil & Gas": "https://youtu.be/AYXEF143jLE&t=181",
+        "Energy Economics": "https://youtu.be/AYXEF143jLE&t=886"
       }
     },
     {
@@ -2216,7 +2406,7 @@
       "spotify_url": "",
       "topics": [
         "Energy Transition",
-        "Climate & Environment"
+        "Industry & Technology"
       ],
       "timestamps": {}
     },
@@ -2279,8 +2469,24 @@
       "spotify_url": "",
       "topics": [
         "Oil & Gas",
-        "Industry & Technology",
-        "Energy Economics"
+        "Energy Economics",
+        "Industry & Technology"
+      ],
+      "timestamps": {}
+    },
+    {
+      "id": "ep_tep_11_26__ron_gusek",
+      "show": "The Energy Pipeline",
+      "name": "Ron Gusek",
+      "role": "President and CEO, Liberty Energy",
+      "date": "2026-11-01",
+      "file": "TEP-11-26- Ron Gusek.docx",
+      "url": "",
+      "spotify_url": "",
+      "topics": [
+        "Oil & Gas",
+        "Energy Economics",
+        "Industry & Technology"
       ],
       "timestamps": {}
     },
@@ -2311,6 +2517,51 @@
       "topics": [
         "Oil & Gas",
         "Energy Economics"
+      ],
+      "timestamps": {}
+    },
+    {
+      "id": "ep_tep_12_26__brad_childers",
+      "show": "The Energy Pipeline",
+      "name": "Brad Childers",
+      "role": "CEO, Archrock",
+      "date": "2026-12-01",
+      "file": "TEP-12-26- Brad Childers.docx",
+      "url": "",
+      "spotify_url": "",
+      "topics": [
+        "Oil & Gas",
+        "Energy Economics"
+      ],
+      "timestamps": {}
+    },
+    {
+      "id": "ep_tep_12_26__claudia_guevara",
+      "show": "The Energy Pipeline",
+      "name": "Claudia Guevara",
+      "role": "Energy Solutions Manager, Canrig (Nabors Drilling)",
+      "date": "2026-12-01",
+      "file": "TEP-12-26- Claudia Guevara.docx",
+      "url": "",
+      "spotify_url": "",
+      "topics": [
+        "Oil & Gas",
+        "Energy Transition"
+      ],
+      "timestamps": {}
+    },
+    {
+      "id": "ep_tep_12_26_rutger_neirs",
+      "show": "The Energy Pipeline",
+      "name": "Rutger Niers",
+      "role": "President & CEO, Edge OFS",
+      "date": "2026-12-01",
+      "file": "TEP-12-26-Rutger Neirs.docx",
+      "url": "",
+      "spotify_url": "",
+      "topics": [
+        "Oil & Gas",
+        "Industry & Technology"
       ],
       "timestamps": {}
     },
@@ -2367,7 +2618,7 @@
       "id": "ep_tic_03_26_jim_brady",
       "show": "The IT Crowd",
       "name": "Jim Brady",
-      "role": "Chief Digital Officer, Baker Hughes Oil Field Services and Equipment segment",
+      "role": "Chief Digital Officer, Baker Hughes Oil Field Services and Equipment",
       "date": "2026-03-01",
       "file": "TIC-03-26-Jim Brady.docx",
       "url": "https://youtu.be/2SqW3KINupo",
@@ -2384,6 +2635,24 @@
       }
     },
     {
+      "id": "ep_tic_04_25_ken_mills",
+      "show": "The IT Crowd",
+      "name": "Ken Mills",
+      "role": "President, Intelisys",
+      "date": "2025-04-01",
+      "file": "TIC-04-25-Ken Mills.docx",
+      "url": "https://youtu.be/2ubuZoJAJAs",
+      "spotify_url": "",
+      "topics": [
+        "Energy Economics",
+        "Industry & Technology"
+      ],
+      "timestamps": {
+        "Energy Economics": "https://youtu.be/2ubuZoJAJAs&t=205",
+        "Industry & Technology": "https://youtu.be/2ubuZoJAJAs&t=263"
+      }
+    },
+    {
       "id": "ep_tic_04_26_brian_uhlmer",
       "show": "The IT Crowd",
       "name": "Brian Uhlmer",
@@ -2394,13 +2663,11 @@
       "spotify_url": "",
       "topics": [
         "Energy Economics",
-        "Oil & Gas",
-        "Energy Transition"
+        "Natural Gas"
       ],
       "timestamps": {
         "Energy Economics": "https://youtu.be/EBhkNGB7oZ0&t=592",
-        "Oil & Gas": "https://youtu.be/EBhkNGB7oZ0&t=109",
-        "Energy Transition": "https://youtu.be/EBhkNGB7oZ0&t=389"
+        "Natural Gas": "https://youtu.be/EBhkNGB7oZ0&t=201"
       }
     },
     {
@@ -2433,15 +2700,11 @@
       "spotify_url": "",
       "topics": [
         "Oil & Gas",
-        "Energy Technology",
-        "Data Centers & AI",
-        "Industry & Technology"
+        "Energy Technology"
       ],
       "timestamps": {
         "Oil & Gas": "https://youtu.be/nMadJB2CchQ&t=82",
-        "Energy Technology": "https://youtu.be/nMadJB2CchQ&t=266",
-        "Data Centers & AI": "https://youtu.be/nMadJB2CchQ&t=452",
-        "Industry & Technology": "https://youtu.be/nMadJB2CchQ&t=29"
+        "Energy Technology": "https://youtu.be/nMadJB2CchQ&t=266"
       }
     },
     {
@@ -2498,7 +2761,7 @@
       "id": "ep_tic_10_15_j_slaughter",
       "show": "The IT Crowd",
       "name": "J Slaughter",
-      "role": "Former CIO, Tokyo Marine",
+      "role": "CIO, Tokyo Marine",
       "date": "2015-10-01",
       "file": "TIC-10-15-J Slaughter.docx",
       "url": "https://youtu.be/_CWMvj93MW8",
@@ -2539,8 +2802,7 @@
       "spotify_url": "",
       "topics": [
         "Oil & Gas",
-        "Energy Technology",
-        "Industry & Technology"
+        "Energy Transition"
       ],
       "timestamps": {}
     },
@@ -2568,19 +2830,49 @@
       "id": "ep_tic_12_25_roopa_misra",
       "show": "The IT Crowd",
       "name": "Roopa Misra",
-      "role": "SVP, Account Management, GeoForce",
+      "role": "SVP, Account Management, Geo Force",
       "date": "2025-12-01",
       "file": "TIC-12-25-Roopa Misra.docx",
       "url": "https://youtu.be/ncX-6jYkABU",
       "spotify_url": "",
       "topics": [
         "Oil & Gas",
-        "Industry & Technology"
+        "Energy Economics"
       ],
       "timestamps": {
         "Oil & Gas": "https://youtu.be/ncX-6jYkABU&t=88",
-        "Industry & Technology": "https://youtu.be/ncX-6jYkABU&t=240"
+        "Energy Economics": "https://youtu.be/ncX-6jYkABU&t=600"
       }
+    },
+    {
+      "id": "ep_tic_12_26__dylan_flye",
+      "show": "The IT Crowd",
+      "name": "Dylan Flye",
+      "role": "Palantir",
+      "date": "2026-12-01",
+      "file": "TIC-12-26- Dylan Flye.docx",
+      "url": "",
+      "spotify_url": "",
+      "topics": [
+        "Oil & Gas",
+        "Energy Economics"
+      ],
+      "timestamps": {}
+    },
+    {
+      "id": "ep_tic_12_26__jim_luteran",
+      "show": "The IT Crowd",
+      "name": "Jim Luteran",
+      "role": "National Channel Manager, Rackspace",
+      "date": "2026-12-01",
+      "file": "TIC-12-26- Jim Luteran.docx",
+      "url": "",
+      "spotify_url": "",
+      "topics": [
+        "Oil & Gas",
+        "Data Centers & AI"
+      ],
+      "timestamps": {}
     }
   ]
 }
